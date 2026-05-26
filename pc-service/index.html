@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>PC Repair & Sales Management</h1>
+
+    <div class="add-box">
+        <input type="text" id="pcName" placeholder="PC Name">
+        <input type="text" id="pcCpu" placeholder="CPU">
+        <input type="text" id="pcRam" placeholder="RAM">
+        <input type="number" id="pcPrice" placeholder="Price">
+
+        <select id="pcStatus">
+            <option value="For Sale">For Sale</option>
+            <option value="Repairing">Repairing</option>
+            <option value="Sold">Sold</option>
+        </select>
+
+        <button id="addBtn">Add PC</button>
+    </div>
+
+    <div id="pcList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
