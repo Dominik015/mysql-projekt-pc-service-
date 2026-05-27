@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    padding: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* FORM */
+.form-box {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.form-box input,
+.form-box select {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #334155;
+    color: white;
+}
+
+.form-box button {
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+    font-size: 16px;
+
+    padding: 16px 20px;
+
+    min-height: 52px;
+}
+
+.form-box button:hover {
+    background: #1d4ed8;
+}
+
+/* GRID */
+.pc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.pc-card {
+    background: #1e293b;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.2s;
+}
+
+.pc-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGE */
+.pc-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+.pc-name {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.pc-info {
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+/* STATUS BADGE BASE */
+.status {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* BADGES ONLY */
+.status.sale {
+    background: #16a34a;
+    color: white;
+}
+
+.status.repair {
+    background: #f59e0b;
+    color: white;
+}
+
+.status.sold {
+    background: #dc2626;
+    color: white;
+}
+
+/* SOLD CARD ONLY */
+.pc-card.sold-card {
+    opacity: 0.4;
+    filter: grayscale(100%);
+}
+
+/* DELETE */
+.delete-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #ef4444;
+    color: white;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+.repair-price {
+    display: block;
+    margin-top: 6px;
+
+    font-size: 12px;
+    font-weight: normal;
+
+    color: #111827;
+
+    background: #fde68a;
+    padding: 4px 8px;
+
+    border-radius: 6px;
+}
+
+.filter-btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+
+    border: none;
+    cursor: pointer;
+
+    background: #334155;
+    color: white;
+
+    font-weight: bold;
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.filter-btn:hover {
+    background: #475569;
+}
